@@ -1,5 +1,5 @@
 ## Algorithms
 
-# Search
+### Search
 
-[Sequential Search](test)
+[Sequential Search](https://github.com/stoimen/algorithms/wiki/Sequential-Search)
