@@ -9,3 +9,7 @@
 * [Jump Search](https://github.com/stoimen/algorithms/wiki/Jump-Search)
 * [Binary Search](https://github.com/stoimen/algorithms/wiki/Binary-Search)
 * [Interpolation Search](https://github.com/stoimen/algorithms/wiki/Interpolation-Search)
+
+### Order statistics
+
+* [Minimum and Maximum](https://github.com/stoimen/algorithms/wiki/Minimum-and-Maximum)
